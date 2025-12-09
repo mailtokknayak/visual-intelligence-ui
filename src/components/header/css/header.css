@@ -1,0 +1,11 @@
+.header-appbar {
+  position: sticky;
+  top: 0;
+  z-index: 1200;
+}
+
+.header-toolbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 16px;
+}
